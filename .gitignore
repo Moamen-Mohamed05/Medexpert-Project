@@ -1,0 +1,22 @@
+﻿# Python & Virtual Environments
+.venv/
+.venv311/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pyprojectx/
+
+# Node & Frontend Build
+node_modules/
+frontend/dist/
+.vite/
+
+# Local Secrets & OS
+.env
+.DS_Store
+Thumbs.db
+
+# Explicitly include merged DB & Prolog facts
+!backend/medexpert_dev.db
+!backend/db_synced_facts.pl
