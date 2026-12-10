@@ -1,0 +1,10 @@
+.venv/
+.venv311/
+__pycache__/
+.pytest_cache/
+.env
+*.bak
+tests/
+sample_reports/
+!medexpert_dev.db
+!db_synced_facts.pl
